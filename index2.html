@@ -272,7 +272,8 @@
                 <div class="flex items-center justify-between">
                     <div>
                         <!-- <h6 class="text-2xl font-bold font-sans mb-2">Welcome to Your MERA X</h6> -->
-                        <p class="text-muted-foreground font-mono">Welcome, [Manishgandhi]! Your xuaco secure cryptocurrency Vault
+                        <p class="text-muted-foreground font-mono">Welcome, [Kennyp]! Your xuaco secure
+                            cryptocurrency Vault
                             dashboard is now active.
                         </p>
                     </div><span data-slot="badge"
@@ -316,53 +317,53 @@
                     </div>
 
                     <script>
-let usdAmountValue = "769.00";
-let usdtAmountValue = "769.00";
-let visible = false;
+                        let usdAmountValue = "8129.03";
+                        let usdtAmountValue = "8129.03";
+                        let visible = false;
 
-const usdEl = document.getElementById("usd-amount");
-const usdtEl = document.getElementById("btc-amount");
-const toggleBtn = document.getElementById("toggle-visibility");
+                        const usdEl = document.getElementById("usd-amount");
+                        const usdtEl = document.getElementById("btc-amount");
+                        const toggleBtn = document.getElementById("toggle-visibility");
 
-function showBalance() {
-    usdEl.textContent = "$" + usdAmountValue;
-    usdtEl.textContent = usdtAmountValue + " USDT";
-}
+                        function showBalance() {
+                            usdEl.textContent = "$" + usdAmountValue;
+                            usdtEl.textContent = usdtAmountValue + " USDT";
+                        }
 
-function hideBalance() {
-    usdEl.textContent = "****";
-    usdtEl.textContent = "****";
-}
+                        function hideBalance() {
+                            usdEl.textContent = "****";
+                            usdtEl.textContent = "****";
+                        }
 
-// Hide balance when page loads
-hideBalance();
+                        // Hide balance when page loads
+                        hideBalance();
 
-// Toggle balance visibility
-toggleBtn.addEventListener("click", function () {
-    visible = !visible;
+                        // Toggle balance visibility
+                        toggleBtn.addEventListener("click", function () {
+                            visible = !visible;
 
-    if (visible) {
-        showBalance();
+                            if (visible) {
+                                showBalance();
 
-        toggleBtn.innerHTML = `
+                                toggleBtn.innerHTML = `
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
         stroke-linejoin="round" class="lucide lucide-eye w-4 h-4">
             <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path>
             <circle cx="12" cy="12" r="3"></circle>
         </svg>`;
-    } else {
-        hideBalance();
+                            } else {
+                                hideBalance();
 
-        toggleBtn.innerHTML = `
+                                toggleBtn.innerHTML = `
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
         stroke-linejoin="round" class="lucide lucide-eye-off w-4 h-4">
             <path d="M17.94 17.94A10.74 10.74 0 0 1 12 19c-4.8 0-8.8-3-10-7 0-1 .5-2 1.1-3M1 1l22 22"></path>
         </svg>`;
-    }
-});
-</script>
+                            }
+                        });
+                    </script>
                 </div>
 
 
@@ -385,8 +386,9 @@ toggleBtn.addEventListener("click", function () {
                     </div>
 
                     <div data-slot="card-content" class="px-6">
-                        <div class="text-2xl font-bold font-sans text-primary">$266.01</div>
-                        <p class="text-xs text-muted-foreground font-mono">Deposit 814.2 TRX to activate your Vault &amp;
+                        <div class="text-2xl font-bold font-sans text-primary">$2845</div>
+                        <p class="text-xs text-muted-foreground font-mono">Deposit 1.50443133 ETH to activate your Vault
+                            &amp;
                             complete your vault withdrawal.</p>
                     </div>
 
